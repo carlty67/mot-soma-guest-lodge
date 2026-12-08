@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   THEME — edit the brand colours and fonts here. Every component uses these
+   tokens (bg-gold, text-charcoal, bg-olive …), so changing a value below
+   restyles the whole site.
+   ========================================================================== */
+@theme {
+  /* Brand palette */
+  --color-charcoal: #292d29;
+  --color-gold: #d8ad36;
+  --color-ivory: #f5f1e8;
+  --color-olive: #64745d;
+  --color-white: #ffffff;
+
+  /* Supporting tones derived from the palette */
+  --color-charcoal-deep: #1c1f1c; /* footer, image overlays            */
+  --color-gold-light: #e4c265; /* hover state of gold buttons        */
+  --color-gold-deep: #7a5c0b; /* gold TEXT on light backgrounds (AA) */
+  --color-ivory-dark: #eae3d3; /* image placeholders, borders        */
+  --color-olive-deep: #4a5845; /* hover state of olive               */
+
+  /* Typography (self-hosted via @fontsource, imported in main.jsx) */
+  --font-display: "Fraunces Variable", ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans: "Figtree Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* Anchored sections shouldn't hide under the fixed header */
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+  }
+  img,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+/* ---------- Subtle scroll reveal (see components/ui/Reveal.jsx) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.7s var(--ease-soft),
+    transform 0.7s var(--ease-soft);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Hero entrance — runs once, CSS only */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.9s var(--ease-soft) both;
+}
+.rise-2 {
+  animation-delay: 0.12s;
+}
+.rise-3 {
+  animation-delay: 0.24s;
+}
+.rise-4 {
+  animation-delay: 0.36s;
+}
+
+/* Lightbox <dialog> backdrop */
+dialog::backdrop {
+  background: rgb(28 31 28 / 0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .rise {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

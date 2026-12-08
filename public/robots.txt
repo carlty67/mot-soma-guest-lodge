@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update to your live domain
+Sitemap: https://www.motsamai.com/sitemap.xml
