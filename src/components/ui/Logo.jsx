@@ -17,24 +17,29 @@ export function LogoMark({ className = 'h-11 w-11' }) {
 
 /** Mark + wordmark. Designed for dark backgrounds (header and footer). */
 export default function Logo({ className = '', compact = false }) {
-  if (site.logo.src) {
-    return <img src={site.logo.src} alt={site.logo.alt} className={`h-11 w-auto ${className}`} height="44" />;
-  }
+  const wordmark = (
+    <span className="leading-none">
+      <span className="block font-display text-[1.3rem] font-medium uppercase tracking-[0.2em] text-white">
+        {site.shortName}
+      </span>
+      <span
+        className={`mt-1.5 whitespace-nowrap text-[0.58rem] font-semibold uppercase tracking-[0.3em] text-gold ${
+          compact ? 'hidden sm:block' : 'block'
+        }`}
+      >
+        {site.tagline}
+      </span>
+    </span>
+  );
+
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
-      <LogoMark />
-      <span className="leading-none">
-        <span className="block font-display text-[1.3rem] font-medium uppercase tracking-[0.2em] text-white">
-          {site.shortName}
-        </span>
-        <span
-          className={`mt-1.5 whitespace-nowrap text-[0.58rem] font-semibold uppercase tracking-[0.3em] text-gold ${
-            compact ? 'hidden sm:block' : 'block'
-          }`}
-        >
-          {site.tagline}
-        </span>
-      </span>
+      {site.logo.src ? (
+        <img src={site.logo.src} alt={site.logo.showWordmark ? '' : site.logo.alt} className="h-11 w-auto shrink-0" height="44" />
+      ) : (
+        <LogoMark />
+      )}
+      {(!site.logo.src || site.logo.showWordmark) && wordmark}
     </span>
   );
 }

@@ -22,45 +22,45 @@ import { images } from './images.js';
  */
 export const rooms = [
   {
-    id: 'room-type-1',
-    name: 'Room Type One',
-    tagline: 'Add a short, inviting line here',
+    id: 'Deluxe Room',
+    name: 'Deluxe Room',
+    tagline: 'Extra space, extra comfort',
     summary:
-      'Replace this with a short description of the room: what makes it comfortable, who it suits, and what guests can expect.',
+      'Our most spacious option, designed for guests who want to settle in and unwind. A relaxed, well-appointed room for a restful stay.',
     description:
       'Replace this with a full description of the room. Mention the bed configuration, the space, the view, and the little details that make a stay comfortable.\n\nA second paragraph can cover who the room suits — business travellers, couples, families — and anything guests should know before they arrive.',
     image: images.room1,
     amenities: ['En-suite bathroom', 'Wi-Fi', 'DSTV', 'Secure parking'],
     facts: { sleeps: '', bed: '', size: '' },
-    priceNote: '',
+    priceNote: '$100',
     placeholder: true,
   },
   {
-    id: 'room-type-2',
-    name: 'Room Type Two',
-    tagline: 'Add a short, inviting line here',
+    id: 'Comfort Room',
+    name: 'Comfort Room',
+    tagline: 'Simple, restful, welcoming',
     summary:
-      'Replace this with a short description of the room: what makes it comfortable, who it suits, and what guests can expect.',
+      'A comfortable room with everything you need for a good nights sleep. A great choice for short visits and solo travellers or couples.',
     description:
       'Replace this with a full description of the room. Mention the bed configuration, the space, the view, and the little details that make a stay comfortable.\n\nA second paragraph can cover who the room suits — business travellers, couples, families — and anything guests should know before they arrive.',
     image: images.room2,
     amenities: ['En-suite bathroom', 'Wi-Fi', 'DSTV', 'Secure parking'],
     facts: { sleeps: '', bed: '', size: '' },
-    priceNote: '',
+    priceNote: '$60',
     placeholder: true,
   },
   {
-    id: 'room-type-3',
-    name: 'Room Type Three',
-    tagline: 'Add a short, inviting line here',
+    id: 'Executive Room',
+    name: 'Executive Room',
+    tagline: 'Elevate your stay with our executive room',
     summary:
-      'Replace this with a short description of the room: what makes it comfortable, who it suits, and what guests can expect.',
+      'A premium room designed for discerning guests who appreciate luxury and comfort. Perfect for business trips or special occasions.',
     description:
-      'Replace this with a full description of the room. Mention the bed configuration, the space, the view, and the little details that make a stay comfortable.\n\nA second paragraph can cover who the room suits — business travellers, couples, families — and anything guests should know before they arrive.',
+      'A premium room designed for discerning guests who appreciate luxury and comfort. Perfect for business trips or special occasions.',
     image: images.room3,
     amenities: ['En-suite bathroom', 'Wi-Fi', 'DSTV', 'Secure parking'],
     facts: { sleeps: '', bed: '', size: '' },
-    priceNote: '',
+    priceNote: '$150',
     placeholder: true,
   },
 ];

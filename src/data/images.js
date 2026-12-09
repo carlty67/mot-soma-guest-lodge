@@ -21,29 +21,30 @@
 const ph = (file) => `/images/placeholders/${file}.svg`;
 
 export const images = {
-  hero: { src: ph('hero'), width: 1600, height: 1000, alt: 'Placeholder: lodge exterior and gardens' },
-  intro: { src: ph('intro'), width: 1000, height: 1250, alt: 'Placeholder: welcoming lodge interior' },
+  hero: { src: '/images/front.jpg', width: 1600, height: 1000, alt: 'The lodge garden at sunset' },
+  intro: { src: '/images/intro.jpg', width: 1000, height: 1250, alt: 'Placeholder: welcoming lodge interior' },
 
-  room1: { src: ph('room-1'), width: 1200, height: 900, alt: 'Placeholder: bedroom' },
-  room2: { src: ph('room-2'), width: 1200, height: 900, alt: 'Placeholder: bedroom' },
-  room3: { src: ph('room-3'), width: 1200, height: 900, alt: 'Placeholder: bedroom' },
+  room1: { src: '/images/deluxe2.jpg', width: 1200, height: 900, alt: 'Placeholder: bedroom' },
+  room2: { src: '/images/comfort.jpg', width: 1200, height: 900, alt: 'Placeholder: bedroom' },
+  room3: { src: '/images/business.jpg', width: 1200, height: 900, alt: 'Placeholder: bedroom' },
 
-  dining1: { src: ph('dining-1'), width: 1200, height: 900, alt: 'Placeholder: restaurant dining' },
-  dining2: { src: ph('dining-2'), width: 1000, height: 1000, alt: 'Placeholder: table setting' },
-  dining3: { src: ph('dining-3'), width: 1200, height: 800, alt: 'Placeholder: prepared dishes' },
+  dining1: { src: '/images/dining2.jpeg', width: 1200, height: 900, alt: 'Placeholder: restaurant dining' },
+  dining2: { src: '/images/dining.jpeg', width: 1000, height: 1000, alt: 'Placeholder: table setting' },
+  dining3: { src: '/images/unnamed.jpg', width: 1200, height: 800, alt: 'Placeholder: prepared dishes' },
 
-  conference1: { src: ph('conference-1'), width: 1200, height: 800, alt: 'Placeholder: conference room' },
-  conference2: { src: ph('conference-2'), width: 1000, height: 1000, alt: 'Placeholder: event set-up' },
+  conference1: { src: '/images/conference-1.jpg', width: 1200, height: 800, alt: 'Placeholder: conference room' },
+  conference2: { src: '/images/conference-2.jpg', width: 1000, height: 1000, alt: 'Placeholder: event set-up' },
 
-  about: { src: ph('about'), width: 1200, height: 900, alt: 'Placeholder: lodge grounds' },
+  about: { src: '/images/about.jpg', width: 1200, height: 900, alt: 'Placeholder: lodge grounds' },
 
-  gallery01: { src: ph('gallery-01'), width: 1200, height: 800, alt: 'Placeholder: grounds' },
-  gallery02: { src: ph('gallery-02'), width: 800, height: 1000, alt: 'Placeholder: guest room' },
-  gallery03: { src: ph('gallery-03'), width: 1000, height: 1000, alt: 'Placeholder: dining' },
-  gallery04: { src: ph('gallery-04'), width: 1200, height: 800, alt: 'Placeholder: events' },
-  gallery05: { src: ph('gallery-05'), width: 800, height: 1100, alt: 'Placeholder: grounds' },
-  gallery06: { src: ph('gallery-06'), width: 1200, height: 800, alt: 'Placeholder: guest room' },
-  gallery07: { src: ph('gallery-07'), width: 800, height: 1000, alt: 'Placeholder: dining' },
-  gallery08: { src: ph('gallery-08'), width: 1200, height: 900, alt: 'Placeholder: grounds' },
-  gallery09: { src: ph('gallery-09'), width: 1000, height: 1000, alt: 'Placeholder: guest room' },
+  gallery01: { src: '/images/front3.jpg', width: 1200, height: 800, alt: 'Placeholder: grounds' },
+  gallery02: { src: '/images/room4.jpg', width: 800, height: 1000, alt: 'Placeholder: guest room' },
+  gallery03: { src: '/images/dining.jpeg', width: 1000, height: 1000, alt: 'Placeholder: dining' },
+  gallery04: { src: '/images/images.jpeg', width: 1200, height: 800, alt: 'Placeholder: events' },
+  gallery05: { src: '/images/exterior.jpeg', width: 800, height: 1100, alt: 'Placeholder: grounds' },
+  gallery06: { src: '/images/room3.jpg', width: 1200, height: 800, alt: 'Placeholder: guest room' },
+  gallery07: { src: '/images/dining2.jpeg', width: 800, height: 1000, alt: 'Placeholder: dining' },
+  gallery08: { src: '/images/grounds.jpeg', width: 1200, height: 900, alt: 'Placeholder: grounds' },
+  gallery09: { src: '/images/room2.jpg', width: 1000, height: 1000, alt: 'Placeholder: guest room' },
+  gallery00: { src: '/images/gsllery.jpeg', width: 1000, height: 1000, alt: 'Placeholder: grounds' },
 };

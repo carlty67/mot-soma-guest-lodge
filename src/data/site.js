@@ -27,7 +27,7 @@ export const site = {
    * To use the official logo file, drop it in /public/images/ and set:
    *   src: '/images/motsamai-logo.svg'   (a horizontal logo incl. wordmark)
    */
-  logo: { src: null, alt: 'Motsamai Guest Lodge' },
+  logo: { src: '/images/mostamailogo.png', alt: 'Motsamai Guest Lodge' , showWordmark: true },
 
   /**
    * Address. Taken from public travel listings — please confirm.
@@ -47,10 +47,10 @@ export const site = {
    */
   contact: {
     isPlaceholder: true,
-    phone: '+263 00 000 0000',
-    email: 'reservations@your-domain.example',
-    whatsappNumber: '263000000000',
-    whatsappDisplay: '+263 00 000 0000',
+    phone: '+263 77 544 8836',
+    email: 'motsamai@iwayafrica.co.zw',
+    whatsappNumber: '263775448836',
+    whatsappDisplay: '+263 77 544 8836',
   },
 
   /** Opening line used when someone taps any WhatsApp button */
@@ -62,7 +62,7 @@ export const site = {
    * Empty links are hidden at launch (visible as "to add" while drafting).
    */
   social: [
-    { name: 'Facebook', icon: 'facebook', url: '' },
+    { name: 'Facebook', icon: 'facebook', url: 'https://www.facebook.com/MotsamaiGuestLodge/' },
     { name: 'Instagram', icon: 'instagram', url: '' },
   ],
 
@@ -73,7 +73,7 @@ export const site = {
    */
   map: {
     query: '17 Tennyson Avenue, Malindela, Bulawayo, Zimbabwe',
-    embedUrl: '',
+    embedUrl: '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14978.940722772311!2d28.6032637!3d-20.1867488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1eb55698a082aa85%3A0xdc1bf7ae4a027e52!2sMotsamai%20Guest%20Lodge!5e0!3m2!1sen!2szw!4v1796777157739!5m2!1sen!2szw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
     linkUrl: '',
   },
 
