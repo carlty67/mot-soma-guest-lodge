@@ -63,7 +63,7 @@ export const site = {
    */
   social: [
     { name: 'Facebook', icon: 'facebook', url: 'https://www.facebook.com/MotsamaiGuestLodge/' },
-    { name: 'Instagram', icon: 'instagram', url: '' },
+    { name: 'Instagram', icon: 'instagram', url: 'https://www.instagram.com/motsamaiguestlodge/' },
   ],
 
   /**
@@ -73,7 +73,7 @@ export const site = {
    */
   map: {
     query: '17 Tennyson Avenue, Malindela, Bulawayo, Zimbabwe',
-    embedUrl: '<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14978.940722772311!2d28.6032637!3d-20.1867488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1eb55698a082aa85%3A0xdc1bf7ae4a027e52!2sMotsamai%20Guest%20Lodge!5e0!3m2!1sen!2szw!4v1796777157739!5m2!1sen!2szw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>',
+    embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14978.940722772311!2d28.6032637!3d-20.1867488!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1eb55698a082aa85%3A0xdc1bf7ae4a027e52!2sMotsamai%20Guest%20Lodge!5e0!3m2!1sen!2szw!4v1796777157739!5m2!1sen!2szw" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin',
     linkUrl: '',
   },
 

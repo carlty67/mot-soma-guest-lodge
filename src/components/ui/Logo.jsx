@@ -19,11 +19,11 @@ export function LogoMark({ className = 'h-11 w-11' }) {
 export default function Logo({ className = '', compact = false }) {
   const wordmark = (
     <span className="leading-none">
-      <span className="block font-display text-[1.3rem] font-medium uppercase tracking-[0.2em] text-white">
+      <span className="block font-display text-[1.0rem] font-medium uppercase tracking-[0.2em] text-white">
         {site.shortName}
       </span>
       <span
-        className={`mt-1.5 whitespace-nowrap text-[0.58rem] font-semibold uppercase tracking-[0.3em] text-gold ${
+        className={`mt-1.5 whitespace-nowrap text-[0.5rem] font-semibold uppercase tracking-[0.3em] text-gold ${
           compact ? 'hidden sm:block' : 'block'
         }`}
       >
